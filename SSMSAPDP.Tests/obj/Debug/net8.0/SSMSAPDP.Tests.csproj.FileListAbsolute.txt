@@ -1,0 +1,6 @@
+C:\APDP\SSMSAPDP\SSMSAPDP.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_SSMSAPDP.Tests
+C:\APDP\SSMSAPDP\SSMSAPDP.Tests\obj\Debug\net8.0\SSMSAPDP.Tests.csproj.AssemblyReference.cache
+C:\APDP\SSMSAPDP\SSMSAPDP.Tests\obj\Debug\net8.0\SSMSAPDP.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\APDP\SSMSAPDP\SSMSAPDP.Tests\obj\Debug\net8.0\SSMSAPDP.Tests.AssemblyInfoInputs.cache
+C:\APDP\SSMSAPDP\SSMSAPDP.Tests\obj\Debug\net8.0\SSMSAPDP.Tests.AssemblyInfo.cs
+C:\APDP\SSMSAPDP\SSMSAPDP.Tests\obj\Debug\net8.0\SSMSAPDP.Tests.csproj.CoreCompileInputs.cache
